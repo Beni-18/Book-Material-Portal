@@ -1,0 +1,61 @@
+.upload-container {
+  max-width: 500px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.upload-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.upload-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.upload-label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  color: #444;
+  text-align: left;
+}
+
+.upload-input,
+.upload-file {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.upload-input:focus,
+.upload-file:focus {
+  border-color: #007bff;
+}
+
+.upload-btn {
+  background-color:var(--green);
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.upload-btn:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
